@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Task Manager Application</h1>
+      <nav aria-label="Main">
+        <a href="#add-task">ADD TASK</a>
+        <a href="#view-task">VIEW TASK</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="add-task">
+        <h2>ADD A NEW TASK</h2>
+
+        <form>
+          <label for="title">Title</label>
+          <input
+            type="text"
+            id="title"
+            name="title"
+            required
+            minlength="3"
+            maxlength="80"
+          />
+
+          <label for="due">Due date</label>
+          <input type="date" id="due" name="Due" />
+
+          <label for="due">Due date</label>
+          <input type="date" id="due" name="due" />
+
+          <fieldset>
+            <legend>Select your category:</legend>
+
+            <input type="radio" id="work" name="category" value="work" />
+            <label for="work">Work</label>
+
+            <input
+              type="radio"
+              id="personal"
+              name="category"
+              value="personal"
+            />
+            <label for="personal">Personal</label>
+
+            <input type="radio" id="study" name="category" value="study" />
+            <label for="study">Study</label>
+          </fieldset>
+
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+
+          <button type="submit">Add Task</button>
+        </form>
+
+        <p aria-live="polite" id="message"></p>
+      </section>
+
+      <section id="view-task">
+        <h2>My Task</h2>
+        <article>
+          <h3>Finish HTML lesson</h3>
+          <p>Due: 2026-12-18 | Priority: High</p>
+          <button type="button">Mark done</button>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Task Manager, Project 1</p>
+    </footer>
+  </body>
+</html>
