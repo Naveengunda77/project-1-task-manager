@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
     <title>Task Manager</title>
   </head>
 
@@ -19,7 +20,7 @@
       <section id="add-task">
         <h2>ADD A NEW TASK</h2>
 
-        <form>
+        <form class="task-form">
           <label for="title">Title</label>
           <input
             type="text"
@@ -37,6 +38,7 @@
           <input type="date" id="due" name="due" />
 
           <fieldset>
+          <div class="radio-group">
             <legend>Select your category:</legend>
 
             <input type="radio" id="work" name="category" value="work" />
@@ -53,7 +55,7 @@
             <input type="radio" id="study" name="category" value="study" />
             <label for="study">Study</label>
           </fieldset>
-
+</div>
           <label for="priority">Priority</label>
           <select id="priority" name="priority">
             <option value="low">Low</option>
@@ -72,7 +74,7 @@
 
       <section id="view-task">
         <h2>My Task</h2>
-        <article>
+        <article class="task-card">
           <h3>Finish HTML lesson</h3>
           <p>Due: 2026-12-18 | Priority: High</p>
           <button type="button">Mark done</button>
