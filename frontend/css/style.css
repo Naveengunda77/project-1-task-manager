@@ -80,3 +80,38 @@ footer {
   padding: 1rem;
   color: #6b7280;
 }
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #2563eb;
+}
+
+input:user-invalid {
+  border-color: #dc2626;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.task-card:hover {
+  border-color: #2563eb;
+}
+
+.task-card:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
