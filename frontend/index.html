@@ -1,24 +1,23 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/style.css" />
     <title>Task Manager</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-
   <body>
     <header>
-      <h1>Task Manager Application</h1>
+      <h1>My Task Manager</h1>
       <nav aria-label="Main">
-        <a href="#add-task">ADD TASK</a>
-        <a href="#view-task">VIEW TASK</a>
+        <a href="#add-task">Add Task</a>
+        <a href="#view-task">View Tasks</a>
       </nav>
     </header>
 
-    <main>
+    <main class="layout">
       <section id="add-task">
-        <h2>ADD A NEW TASK</h2>
+        <h2>Add a New Task</h2>
 
         <form class="task-form">
           <label for="title">Title</label>
@@ -26,36 +25,38 @@
             type="text"
             id="title"
             name="title"
+            placeholder="e.g. Finish CSS lesson"
             required
             minlength="3"
             maxlength="80"
           />
 
           <label for="due">Due date</label>
-          <input type="date" id="due" name="Due" />
-
-          <label for="due">Due date</label>
           <input type="date" id="due" name="due" />
 
           <fieldset>
-          <div class="radio-group">
             <legend>Select your category:</legend>
-
-            <input type="radio" id="work" name="category" value="work" />
-            <label for="work">Work</label>
-
-            <input
-              type="radio"
-              id="personal"
-              name="category"
-              value="personal"
-            />
-            <label for="personal">Personal</label>
-
-            <input type="radio" id="study" name="category" value="study" />
-            <label for="study">Study</label>
+            <div class="radio-group">
+              <div>
+                <input type="radio" id="work" name="category" value="work" />
+                <label for="work">Work</label>
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  id="personal"
+                  name="category"
+                  value="personal"
+                />
+                <label for="personal">Personal</label>
+              </div>
+              <div>
+                <input type="radio" id="study" name="category" value="study" />
+                <label for="study">Study</label>
+              </div>
+            </div>
           </fieldset>
-</div>
+
           <label for="priority">Priority</label>
           <select id="priority" name="priority">
             <option value="low">Low</option>
@@ -73,12 +74,27 @@
       </section>
 
       <section id="view-task">
-        <h2>My Task</h2>
-        <article class="task-card">
-          <h3>Finish HTML lesson</h3>
-          <p>Due: 2026-12-18 | Priority: High</p>
-          <button type="button">Mark done</button>
-        </article>
+        <h2>My Tasks</h2>
+
+        <div class="task-grid">
+          <article class="task-card">
+            <h3>Finish HTML lesson</h3>
+            <p>Due: 2026-12-18 | Priority: High</p>
+            <button type="button">Mark done</button>
+          </article>
+
+          <article class="task-card">
+            <h3>Practice Flexbox</h3>
+            <p>Due: 2026-12-19 | Priority: Medium</p>
+            <button type="button">Mark done</button>
+          </article>
+
+          <article class="task-card">
+            <h3>Learn CSS Grid</h3>
+            <p>Due: 2026-12-20 | Priority: Low</p>
+            <button type="button">Mark done</button>
+          </article>
+        </div>
       </section>
     </main>
 
